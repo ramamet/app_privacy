@@ -206,30 +206,50 @@
             </div>
             <h1>Petpoopy Privacy Policy</h1>
             <p class="subtitle">A stool tracker for dogs and cats</p>
-            <p class="updated">Last updated: 2 August 2026</p>
+            <p class="updated">Last updated: 11 December 2026</p>
         </header>
 
         <div class="card">
             <h2><span class="icon">🔒</span> Our Commitment</h2>
             <p>Petpoopy is built to work without knowing anything about you. There is no account to create, no server to send your pet's records to, and no company on the other end reading them.</p>
+            <p>The free version shows ads from Google AdMob, and that is the one part of the app that involves a third party. It is described in full under Advertising below. Your pet's records are never part of it.</p>
             <div class="highlight">
-                <p>We do not collect, store, or transmit any of your data. Everything you record stays on your phone.</p>
+                <p>We do not collect, store, or transmit your pet's records. Everything you record stays on your phone.</p>
             </div>
-            <p>That is not a policy we chose to write kindly. It is how the app is built: there is no code in Petpoopy that sends your records anywhere, because there is nowhere for them to go.</p>
+            <p>That is not a policy we chose to write kindly. It is how the app is built: there is no code in Petpoopy that sends your records anywhere, because there is nowhere for them to go. The ad library is never given a log, a photo, a pet's details or anything else you enter.</p>
         </div>
 
         <div class="card">
             <h2><span class="icon">📊</span> Data Collection</h2>
-            <p>Petpoopy collects <strong>nothing</strong>. To be specific, we do not gather:</p>
+            <p>We, the developer, collect <strong>nothing</strong>. To be specific, we do not gather:</p>
             <ul>
                 <li>Your name, email address, phone number, or any account details</li>
                 <li>Your pet's name, breed, age, weight, microchip number, or health record</li>
                 <li>Stool logs, photos, symptoms, treatments, or diet entries</li>
                 <li>Your location</li>
-                <li>Device identifiers, advertising IDs, or usage analytics</li>
+                <li>Usage analytics</li>
                 <li>Crash reports or diagnostics</li>
             </ul>
-            <p>There are no analytics tools, no advertising networks, and no third-party trackers in the app.</p>
+            <p>There are no analytics tools in the app. The only third-party service is Google AdMob, in the free version, which collects some device data on Google's behalf to show ads (see below). That data goes to Google, not to us.</p>
+        </div>
+
+        <div class="card">
+            <h2><span class="icon">📢</span> Advertising</h2>
+            <p>The free version displays ads provided by Google AdMob, a service operated by Google LLC. A banner appears on some screens, and occasionally a full-screen ad after a routine log. No ad is shown after a log that needs attention, or while your pet has an active alert.</p>
+            <p>To serve ads, Google AdMob may collect:</p>
+            <ul>
+                <li>Your device's advertising identifier</li>
+                <li>Your IP address, and a general location derived from it</li>
+                <li>Device information such as model and operating system</li>
+                <li>Ad interaction data, such as whether an ad was shown or tapped</li>
+            </ul>
+            <div class="highlight">
+                <p>AdMob never receives your pet's records. It has no access to your logs, photos, symptoms, weights, treatments, diet entries or anything else stored by the app.</p>
+            </div>
+            <p>Where the law requires it (for example in the EEA and the UK), the app asks for your consent through Google's consent form before any personalised ads are shown, and you can change your choice at any time under <strong>Settings → Ad privacy</strong>.</p>
+            <p>Anywhere, you can limit ad personalisation or reset your advertising identifier in your phone's Android settings under Google → Ads.</p>
+            <p><strong>Petpoopy Pro removes all ads.</strong> With the unlock active, the ad library is not started and no ad request is made.</p>
+            <p>Google's handling of this data is covered by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
         </div>
 
         <div class="card">
@@ -261,13 +281,14 @@
                     <tr><td>Notifications</td><td>The daily reminder to log, if you turn it on</td><td><span class="badge badge-optional">Optional</span></td></tr>
                     <tr><td>Run after restart</td><td>So that reminder survives a reboot</td><td><span class="badge badge-required">Silent</span></td></tr>
                     <tr><td>Vibrate</td><td>Haptic feedback, which you can switch off in Settings</td><td><span class="badge badge-required">Silent</span></td></tr>
-                    <tr><td>Internet</td><td>Google Play Billing only, for the optional purchase</td><td><span class="badge badge-required">Silent</span></td></tr>
+                    <tr><td>Internet</td><td>Ads in the free version, and Google Play Billing for the optional purchase</td><td><span class="badge badge-required">Silent</span></td></tr>
+                    <tr><td>Advertising ID</td><td>Added by Google AdMob to show ads in the free version</td><td><span class="badge badge-required">Silent</span></td></tr>
                     <tr><td>Billing</td><td>The optional one-time purchase</td><td><span class="badge badge-required">Silent</span></td></tr>
                 </tbody>
             </table>
             <p>Petpoopy does <strong>not</strong> request camera, photos or media, storage, microphone, location, contacts, or body sensors.</p>
             <div class="highlight">
-                <p>About the internet permission: the app itself makes no network requests. That permission is added automatically by Google Play's billing library so the optional purchase can be processed. Nothing about you or your pet is sent over it.</p>
+                <p>About the internet permission: it is used by Google AdMob to load ads in the free version, and by Google Play's billing library to process the optional purchase. Your pet's records are never sent over it.</p>
             </div>
         </div>
 
@@ -280,7 +301,7 @@
 
         <div class="card">
             <h2><span class="icon">💳</span> Purchases</h2>
-            <p>Petpoopy is free to download and use. There is one optional purchase, Petpoopy Pro, which is a single payment rather than a subscription.</p>
+            <p>Petpoopy is free to download and use, with ads. There is one optional purchase, Petpoopy Pro, which is a single payment rather than a subscription and removes all ads.</p>
             <p>Payment is handled entirely by Google Play. We never see or store your card details, billing address, or any part of the transaction. All the app keeps is a single yes-or-no flag on your device recording that the unlock is active.</p>
             <p>Google Play's own privacy policy covers the payment itself.</p>
         </div>
@@ -300,18 +321,18 @@
                 <li>Use <strong>Settings → Your data → Delete all data</strong> to erase every pet, log, photo and setting at once</li>
                 <li>Uninstall the app to remove everything</li>
             </ul>
-            <p>There is nothing to request from us, because we hold nothing. One exception worth naming: the record that you purchased Pro survives a wipe, so that erasing your data does not also cost you the thing you paid for.</p>
+            <p>There is nothing to request from us, because we hold nothing. Data collected by Google AdMob is held by Google and covered by Google's privacy policy. One exception worth naming: the record that you purchased Pro survives a wipe, so that erasing your data does not also cost you the thing you paid for.</p>
         </div>
 
         <div class="card">
             <h2><span class="icon">👶</span> Children's Privacy</h2>
-            <p>Petpoopy is intended for adults looking after a pet. It collects no data from anyone, of any age. We do not knowingly collect personal information from children, because we do not collect personal information at all.</p>
+            <p>Petpoopy is intended for adults looking after a pet. It is not directed at children. We do not collect personal information from anyone, of any age; the only data collected is the device data Google AdMob uses to show ads in the free version, described above.</p>
         </div>
 
         <div class="card">
             <h2><span class="icon">🔄</span> Changes to This Policy</h2>
             <p>If this policy changes, the updated version will appear here with a new date, and a material change will be noted in the app's release notes.</p>
-            <p>If Petpoopy ever gained a feature that sent data anywhere, that would be described here plainly and before the feature shipped, not after.</p>
+            <p>If Petpoopy ever gained a feature that sent data anywhere, that would be described here plainly and before the feature shipped, not after. The addition of ads in version 1.1.0 is described in this version of the policy.</p>
         </div>
 
         <div class="card">
